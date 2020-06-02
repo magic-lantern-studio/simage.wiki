@@ -23,4 +23,4 @@ simage is built using the CMake tools. It is maintained and tested on the Ubuntu
 For information on how to build simage:
 
 * [[simage 1.8.0 Build Instructions for Linux]]
-* [[simage 1.8.0 Build Instructions for Windows]]
+* simage 1.8.0 Build Instructions for Windows - TBD

@@ -45,7 +45,7 @@ These instructions focus on building the simage library using the Wizzer Works s
 Use cmake to generate a build environment with UNIX Makefiles.
 
 ````
-$ cmake -Hsimage -Bsimage_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DCOIN_BUILD_DOCUMENTATION=OFF
+$ cmake -Hsimage -Bsimage_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DSIMAGE_BUILD_DOCUMENTATION=OFF
 ````
 
 This will create a simage_build directory containing the build Makefile hierarchy.

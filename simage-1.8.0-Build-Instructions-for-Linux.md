@@ -32,9 +32,9 @@ The tip of the source tree will be cloned into the _simage_ directory.
 
 ## Use the Magic Lantern Branch
 
-Note that, unlike the Coin3D git repository, the simage source does not supply a "magiclantern" branch (since no modifications to Magic Lantern are required).
+Note that, unlike the Coin git repository, the simage source does not supply a "magiclantern" branch (since no modifications to Magic Lantern are required).
 
-Note that the master branch contains the source from the original simage v1.8.0 tar package. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
+Note that the master branch contains the source from the original simage v1.8.0 Github repository. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
 
 ## simage Build Instructions
 

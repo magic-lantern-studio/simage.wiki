@@ -6,7 +6,7 @@ This page describes how to build simage v1.8.0 for the Ubuntu 18.04 LTS platform
 - [Download the Source](#download-the-source)
   * [Use the Magic Lantern Branch](#use-the-magic-lantern-branch)
 - [simage Build Instructions](#simage-build-instructions)
-  * [Configure the Build Directory](#configure-the-build-directory)
+  * [run CMake](#run-cmake)
   * [Build the simage Library](#build-the-simage-library)
   * [Install the simage Library](#install-the-simage-library)
 
@@ -40,28 +40,31 @@ Note that the master branch contains the source from the original simage v1.8.0 
 
 These instructions focus on building the simage library using the Wizzer Works source distribution. The instructions are geared towards an Ubuntu 18.04 LTS host development platform.
 
-### Configure the Build Directory
+### Run CMake
 
-Build the libraries and distribution elements (i.e. documentation) in a separate directory. Be sure to enable the HTML and man page generation.
+Use cmake to generate a build environment with UNIX Makefiles.
 
-~~~~
-mkdir simage-build
-cd simage-build
-../coin3d-simage-code/configure --enable-html --enable-man
-~~~~
+````
+$ cmake -Hsimage -Bsimage_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DCOIN_BUILD_DOCUMENTATION=OFF
+````
+
+This will create a simage_build directory containing the build Makefile hierarchy.
 
 ## Build the simage Library
-Build the simage library, libsimage.so:
+
+Build the simage library, **libsimage.so**:
 
 ~~~~
-make
+$ cd simage_build
+$ make
 ~~~~
 
 ## Install the simage Library
+
 To install the library, header files and documentation, do the following:
 
 ~~~~
-make install
+$ make install
 ~~~~
 
 The library will be installed in */usr/local/lib/libsimage.so*. The header files will be installed in the */usr/local/include* directory. HTML pages are populated in the */usr/local/share/doc/simage/html* directory. The manual pages are installed into */usr/local/man*.

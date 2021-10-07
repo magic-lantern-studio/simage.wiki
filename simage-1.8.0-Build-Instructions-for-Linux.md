@@ -17,7 +17,7 @@ This page describes how to build simage v1.8.0 for the Ubuntu 18.04 LTS platform
 simage has the following dependencies:
 
 ~~~~~
-sudo apt-get install libsndfile1-dev libgif-dev libjpeg-dev libtiff-dev
+sudo apt-get install libsndfile1-dev libgif-dev libjpeg-dev libtiff-dev libzstd-dev
 ~~~~~
 
 # Download the Source

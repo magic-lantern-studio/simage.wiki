@@ -7,7 +7,8 @@ Except for the following dependencies, use the instructions on the [simage 1.8.0
 Use brew to install the following libraries:
 
 ````
-brew install libJPEG
-brew install libTIFF
+brew install libgif
+brew install libjpeg
+brew install libtiff
 brew install libsndfile
 ````

@@ -1,4 +1,4 @@
-This page describes how to build simage v1.8.0 for the Windows 10 platform. These instructions use the new CMake build environment (autoconf support has been deprecated).
+This page describes how to build simage v1.8.0 for the Windows 10 platform. These instructions use the new CMake build environment.
 
 # Table of Contents
 

@@ -1,4 +1,4 @@
-This page describes how to build simage v1.8.0 for the Windows 10 platform. These instructions use the new CMake build environment.
+This page describes how to build simage v1.8.3 for the Windows 10 platform. These instructions use the new CMake build environment.
 
 # Table of Contents
 

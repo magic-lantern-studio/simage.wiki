@@ -73,4 +73,4 @@ cmake --build simage_build --target INSTALL --config Release -- /nologo /verbosi
 >[!Note]
 > Use "--config Debug" to install the debug version of the library.
 
-The library will be installed in *C:\Coin3D\lib\simage.1dll*. The header files will be installed in the *C:\Coin3D\include* directory. HTML pages are populated in the *C:\Coin3D\share\doc\simage\html* directory. The manual pages are installed into *C:\Coin3D\share\doc\simage\man*.
+The library, simage1.dll and simage1.lib, will be installed in *C:\Coin3D\lib*. The header files will be installed in the *C:\Coin3D\include* directory. HTML pages are populated in the *C:\Coin3D\share\doc\simage\html* directory. The manual pages are installed into *C:\Coin3D\share\doc\simage\man*.

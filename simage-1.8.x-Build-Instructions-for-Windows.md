@@ -17,6 +17,7 @@ This page describes how to build simage v1.8.3 for the Windows 10 platform. Thes
 simage has the following dependencies:
 
 * Visual Studio 2017
+* CMake
 
 # Download the Source
 

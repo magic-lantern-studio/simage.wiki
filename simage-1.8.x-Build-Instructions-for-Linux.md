@@ -6,7 +6,7 @@ This page describes how to build simage v1.8.3 for the Ubuntu 18.04 LTS platform
 - [Download the Source](#download-the-source)
   * [Use the Magic Lantern Branch](#use-the-magic-lantern-branch)
 - [simage Build Instructions](#simage-build-instructions)
-  * [run CMake](#run-cmake)
+  * [Run CMake](#run-cmake)
   * [Build the simage Library](#build-the-simage-library)
   * [Install the simage Library](#install-the-simage-library)
 

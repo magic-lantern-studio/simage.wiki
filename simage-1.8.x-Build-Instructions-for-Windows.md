@@ -53,19 +53,24 @@ This will create a simage_build directory containing the build Makefile hierarch
 
 ## Build the simage Library
 
-Build the simage library, **libsimage.so**:
+Build the simage library, **simage1.dll**:
 
 ~~~~
-cd simage_build
-make
+cmake --build simage_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
 ~~~~
+
+>[!Note]
+> Use "--config Debug" to build the debug version of the library.
 
 ## Install the simage Library
 
 To install the library, header files and documentation, do the following:
 
 ~~~~
-make install
+cmake --build simage_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
 ~~~~
 
-The library will be installed in *C:\Coin3D\lib\libsimage.dll*. The header files will be installed in the *C:\Coin3D\include* directory. HTML pages are populated in the *C:\Coin3D\share\doc\simage\html* directory. The manual pages are installed into *C:\Coin3D\share\doc\simage\man*.
+>[!Note]
+> Use "--config Debug" to install the debug version of the library.
+
+The library will be installed in *C:\Coin3D\lib\simage.1dll*. The header files will be installed in the *C:\Coin3D\include* directory. HTML pages are populated in the *C:\Coin3D\share\doc\simage\html* directory. The manual pages are installed into *C:\Coin3D\share\doc\simage\man*.

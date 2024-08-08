@@ -1,4 +1,4 @@
-This page describes how to build simage v1.8.0 for the Ubuntu 18.04 LTS platform. These instructions use the new CMake build environment (autoconf support has been deprecated).
+This page describes how to build simage v1.8.0 for the Windows 10 platform. These instructions use the new CMake build environment (autoconf support has been deprecated).
 
 # Table of Contents
 
@@ -16,9 +16,7 @@ This page describes how to build simage v1.8.0 for the Ubuntu 18.04 LTS platform
 
 simage has the following dependencies:
 
-~~~~~
-sudo apt-get install libsndfile1-dev libgif-dev libjpeg-dev libtiff-dev libzstd-dev
-~~~~~
+* Visual Studio 2017
 
 # Download the Source
 
@@ -38,14 +36,14 @@ Note that the master branch contains the source from the original simage v1.8.0 
 
 ## simage Build Instructions
 
-These instructions focus on building the simage library using the Wizzer Works source distribution. The instructions are geared towards an Ubuntu 18.04 LTS host development platform.
+These instructions focus on building the simage library using the Wizzer Works source distribution. The instructions are geared towards an Windows 10 host development platform.
 
 ### Run CMake
 
 Use cmake to generate a build environment with UNIX Makefiles.
 
 ````
-cmake -Hsimage -Bsimage_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DSIMAGE_BUILD_DOCUMENTATION=OFF
+cmake -Hsimage -Bsimage_build -G "Visual Studio 15 2017" -A x64 -DCMAKE_INSTALL_PREFIX=C:\Coin3D -DBOOST_ROOT=C:\local\boost_1_66_0 -DCOIN_BUILD_DOCUMENTATION=OFF
 ````
 
 This will create a simage_build directory containing the build Makefile hierarchy.
@@ -67,4 +65,4 @@ To install the library, header files and documentation, do the following:
 make install
 ~~~~
 
-The library will be installed in */usr/local/lib/libsimage.so*. The header files will be installed in the */usr/local/include* directory. HTML pages are populated in the */usr/local/share/doc/simage/html* directory. The manual pages are installed into */usr/local/man*.
+The library will be installed in *C:\Coin3D\lib\libsimage.dll*. The header files will be installed in the *C:\Coin3D\include* directory. HTML pages are populated in the *C:\Coin3D\share\doc\simage\html* directory. The manual pages are installed into *C:\Coin3D\share\doc\simage\man*.

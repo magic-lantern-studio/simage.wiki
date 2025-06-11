@@ -1,4 +1,4 @@
-This page describes how to build simage v1.8.3 for the Windows 10 platform. These instructions use the new CMake build environment.
+This page describes how to build simage v1.8.3 for the Windows 10/11 platform. These instructions use the new CMake build environment.
 
 # Table of Contents
 
@@ -16,8 +16,8 @@ This page describes how to build simage v1.8.3 for the Windows 10 platform. Thes
 
 simage has the following dependencies:
 
-* Visual Studio 2017
-* CMake
+* Visual Studio 2022
+* CMake v3.29.9
 
 # Download the Source
 

@@ -37,7 +37,7 @@ Note that the master branch contains the source from the original simage v1.8.0 
 
 ## simage Build Instructions
 
-These instructions focus on building the simage library using the Wizzer Works source distribution. The instructions are geared towards an Windows 10 host development platform.
+These instructions focus on building the simage library using the Wizzer Works source distribution. The instructions are geared towards an Windows 10/11 host development platform.
 
 ### Run CMake
 

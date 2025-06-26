@@ -1,4 +1,4 @@
-# Welcome to simage!
+Welcome to simage!
 
 _simage_ is an image library for Coin3D, a high-level, retained-mode toolkit for effective 3D graphics development. simage is derived from simage v1.8.0 with modifications made to support the Wizzer Works Magic Lantern projects.
 

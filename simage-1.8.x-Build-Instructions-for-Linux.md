@@ -1,4 +1,4 @@
-This page describes how to build simage v1.8.3 for the Ubuntu 18.04 LTS platform. These instructions use the new CMake build environment (autoconf support has been deprecated).
+This page describes how to build simage v1.8.3 for the Ubuntu 22.04 LTS platform. These instructions use the new CMake build environment (autoconf support has been deprecated).
 
 # Table of Contents
 
